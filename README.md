@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Aggelikh,
 
-<!--
-**dit23057/dit23057** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a 3rd-year Computer Science student with interest in algorithms, systems programming, networking, and security.
 
-Here are some ideas to get you started:
+## Technical Interests
+- C programming
+- Data structures and algorithms
+- Cryptography and cryptanalysis
+- Client-server systems
+- Computer vision
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Projects
+- **TEA Cryptanalysis Project** – cryptanalysis-related implementation and analysis
+- **Client-Server C Project** – networking and communication in C
+- **Computer Vision Final Project** – image processing / vision-related work
+- **Expression Tree Evaluation in C** – binary trees and expression evaluation
+
+## Currently Improving
+- Writing cleaner project documentation
+- Building more practical software projects
+- Strengthening problem-solving and implementation skills
